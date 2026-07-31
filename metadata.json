@@ -1,0 +1,6 @@
+{
+  "name": "PIXELZO AI Studio",
+  "description": "The Ultimate Enterprise AI Image Processing Platform with automatic AI computer vision analysis, restoration, generative tools, and interactive studio canvas editor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .bg-grid-pattern {
+    background-image: radial-gradient(rgba(255, 255, 255, 0.1) 1px, transparent 1px);
+    background-size: 24px 24px;
+  }
+  .bg-density-dark {
+    background-color: #050508;
+  }
+  .bg-density-panel {
+    background-color: #0a0a0f;
+  }
+  .bg-density-header {
+    background-color: #07070b;
+  }
+  .border-density {
+    border-color: rgba(255, 255, 255, 0.1);
+  }
+}
+
+/* Custom High Density Sleek Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #050508;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}
